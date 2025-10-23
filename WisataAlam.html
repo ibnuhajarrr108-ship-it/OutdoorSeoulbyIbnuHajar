@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OutdoorSeoul - Toko & Persewaan Alat Camping</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+    header {
+      background-color: rgba(43, 138, 120, 0.9);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin-bottom: 5px;
+    }
+    header p {
+      font-style: italic;
+      margin-top: 0;
+    }
+    nav {
+      background-color: rgba(31, 111, 99, 0.9);
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+    main {
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.9);
+      color: #222;
+      border-radius: 10px;
+      max-width: 700px;
+      margin: 20px auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+    .slide {
+      display: none;
+    }
+    .slide.active {
+      display: block;
+      animation: fade 0.5s ease-in-out;
+    }
+    @keyframes fade {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    .harga {
+      color: #2b8a78;
+      font-weight: bold;
+    }
+    .deskripsi {
+      font-size: 14px;
+      color: #444;
+      background-color: #f3f3f3;
+      padding: 10px;
+      border-radius: 5px;
+      margin-top: 10px;
+      text-align: left;
+    }
+    .rating {
+      color: #e0b000;
+      font-weight: bold;
+    }
+    button {
+      background-color: #2b8a78;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 5px;
+    }
+    button:hover {
+      background-color: #1f6f63;
+    }
+    footer {
+      background-color: rgba(43, 138, 120, 0.9);
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+    .controls {
+      margin-top: 15px;
+    }
+    .wisata {
+      margin-top: 30px;
+      text-align: left;
+    }
+    .wisata h2 {
+      font-style: italic;
+      font-weight: bold;
+      text-align: center;
+      color: #1f6f63;
+    }
+    .gunung {
+      background-color: #f3f3f3;
+      color: #222;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .gunung h3 {
+      margin-bottom: 5px;
+      color: #2b8a78;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🏕️ OutdoorSeoul</h1>
+    <p>Teman terbaik untuk petualangan alam dan camping seru!</p>
+  </header>
+
+  <nav>
+    <a href="#">Beranda</a>
+    <a href="#">Produk</a>
+    <a href="#">Sewa</a>
+    <a href="#">Kontak</a>
+  </nav>
+
+  <main>
+    <h2>Daftar Produk</h2>
+
+    <div class="slide active">
+      <h3>Tenda 2-3 Orang</h3>
+      <p>Tenda ringan dan mudah dipasang, cocok untuk keluarga kecil.</p>
+      <p class="harga">Beli: Rp 850.000 | Sewa: Rp 80.000/hari</p>
+      <div class="deskripsi">
+        <strong>Kegunaan:</strong> Memberikan perlindungan dari hujan, angin, dan serangga.  
+        <br><span class="rating">Rating Survival: ★★★★★ (5/5)</span>
+      </div>
+    </div>
+
+    <div class="slide">
+      <h3>Sleeping Bag</h3>
+      <p>Hangat dan tahan air, nyaman untuk segala kondisi cuaca.</p>
+      <p class="harga">Beli: Rp 250.000 | Sewa: Rp 30.000/hari</p>
+      <div class="deskripsi">
+        <strong>Kegunaan:</strong> Menjaga tubuh tetap hangat di malam hari dan mencegah hipotermia.  
+        <br><span class="rating">Rating Survival: ★★★★☆ (4/5)</span>
+      </div>
+    </div>
+
+    <div class="slide">
+      <h3>Kompor Camping</h3>
+      <p>Kompor gas portabel dengan nyala api stabil dan efisien.</p>
+      <p class="harga">Beli: Rp 220.000 | Sewa: Rp 25.000/hari</p>
+      <div class="deskripsi">
+        <strong>Kegunaan:</strong> Untuk memasak dan membuat minuman hangat saat di alam terbuka.  
+        <br><span class="rating">Rating Survival: ★★★★★ (5/5)</span>
+      </div>
+    </div>
+
+    <div class="slide">
+      <h3>Lampu Camping LED</h3>
+      <p>Lampu LED bertenaga baterai dengan pencahayaan kuat.</p>
+      <p class="harga">Beli: Rp 120.000 | Sewa: Rp 15.000/hari</p>
+      <div class="deskripsi">
+        <strong>Kegunaan:</strong> Menyediakan penerangan di malam hari agar tetap aman dan nyaman.  
+        <br><span class="rating">Rating Survival: ★★★★☆ (4/5)</span>
+      </div>
+    </div>
+
+    <div class="slide">
+      <h3>Backpack 40L</h3>
+      <p>Tas ransel besar dan kuat, ideal untuk mendaki atau touring.</p>
+      <p class="harga">Beli: Rp 450.000 | Sewa: Rp 50.000/hari</p>
+      <div class="deskripsi">
+        <strong>Kegunaan:</strong> Menyimpan perlengkapan penting saat hiking dan camping.  
+        <br><span class="rating">Rating Survival: ★★★★☆ (4/5)</span>
+      </div>
+    </div>
+
+    <div class="slide">
+      <h3>Matras Camping</h3>
+      <p>Matras empuk dan ringan, menjaga kenyamanan saat tidur.</p>
+      <p class="harga">Beli: Rp 180.000 | Sewa: Rp 20.000/hari</p>
+      <div class="deskripsi">
+        <strong>Kegunaan:</strong> Menambah kenyamanan tidur dan mengurangi rasa dingin dari tanah.  
+        <br><span class="rating">Rating Survival: ★★★☆☆ (3/5)</span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button onclick="prevSlide()">⬅️ Sebelumnya</button>
+      <button onclick="nextSlide()">➡️ Selanjutnya</button>
+    </div>
+
+    <div class="wisata">
+      <h2><i><b>Wisata Alam Pendakian untuk Pemula di Jawa</b></i></h2>
+
+      <div class="gunung">
+        <h3>Gunung Papandayan (Jawa Barat)</h3>
+        <p>Gunung dengan jalur landai, pemandangan kawah, dan padang edelweiss. Cocok untuk pemula dengan waktu pendakian sekitar 4-5 jam.</p>
+      </div>
+
+      <div class="gunung">
+        <h3>Gunung Prau (Jawa Tengah)</h3>
+        <p>Gunung favorit para pendaki pemula. Jalur mudah dan pemandangan “golden sunrise” dari puncak sangat menakjubkan.</p>
+      </div>
+
+      <div class="gunung">
+        <h3>Gunung Andong (Magelang)</h3>
+        <p>Gunung kecil dengan jalur singkat sekitar 2 jam pendakian. Cocok untuk latihan pertama sebelum naik gunung tinggi.</p>
+      </div>
+
+      <div class="gunung">
+        <h3>Gunung Panderman (Batu, Malang)</h3>
+        <p>Rute aman dan bisa ditempuh 3-4 jam. Cocok untuk pendaki pemula dengan pemandangan kota Batu dari puncak.</p>
+      </div>
+
+      <div class="gunung">
+        <h3>Gunung Nglanggeran (Gunung Kidul)</h3>
+        <p>Lebih mirip bukit batu purba dengan jalur singkat. Cocok untuk keluarga atau pendaki baru yang ingin menikmati panorama senja.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    &copy; 2025 OutdoorSeoul. Semua Hak Dilindungi.
+  </footer>
+
+  <script>
+    let index = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(i) {
+      slides.forEach(slide => slide.classList.remove('active'));
+      slides[i].classList.add('active');
+    }
+
+    function nextSlide() {
+      index = (index + 1) % slides.length;
+      showSlide(index);
+    }
+
+    function prevSlide() {
+      index = (index - 1 + slides.length) % slides.length;
+      showSlide(index);
+    }
+  </script>
+
+</body>
+</html>
